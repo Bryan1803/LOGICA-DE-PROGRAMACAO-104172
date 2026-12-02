@@ -8,12 +8,46 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 15px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-pagina-1 {
+    background-image: url(https://wallpapers.com/images/featured/blue-lock-manga-zdlvz1ap4zwy7gc2.);
+}
+
+.body-pagina-2 {
+    background-image: url(https://wallpapers.com/images/featured/blue-lock-manga-zdlvz1ap4zwy7gc2.);
 }
 
 h1 {
     color: rgb(46, 196, 56);
     font-size: 50px;
     text-align: center;
-    margin: 50px;
-    margin-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+p {
+    margin: 20px;
+    color: red;
+}
+
+.paragrafo-1 {
+    color: blue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+a {
+    display: block;
+    color: red;
+    text-decoration: none;
+    margin: 5px;
+    text-align: center;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
 }
