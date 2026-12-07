@@ -1,0 +1,18 @@
+/* ZERAR AS CONFIGURAÇÕES DO NAVEGADOR. */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: blue;
+}
+
+/* MUDA SOMENTE O TEXTO NO PARÁGRAFO. */
+p {
+    font-size: 14px;
+    color: red;
+}
