@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dá uma olhada nisso aqui</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="body-pagina-1">
+
+  <div class="container">
+    <span class="selo-verificado">● ARQUIVO COMPARTILHADO</span>
+    <h1>Eae! Olha isso aqui 👀</h1>
+    
+    <p class="paragrafo-1">
+      Tava mexendo umas coisas aqui e achei um negócio que tem tudo a ver com você.
+    </p>
+    
+    <p>
+      Antes que você pergunte o que é, clica aí embaixo para ver com seus próprios olhos.
+    </p>
+    
+    <div class="acoes">
+      <a class="botao botao-serio" href="segunda-pagina.html" onclick="tocarPato(event)">
+        Abrir arquivo agora ➡️
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function tocarPato(event) {
+      event.preventDefault();
+
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+
+      function fazerQuack(inicio) {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        const filter = ctx.createBiquadFilter();
+
+        osc.type = 'sawtooth';
+        filter.type = 'bandpass';
+        filter.frequency.setValueAtTime(800, inicio);
+        filter.Q.setValueAtTime(4, inicio);
+
+        osc.frequency.setValueAtTime(320, inicio);
+        osc.frequency.exponentialRampToValueAtTime(160, inicio + 0.22);
+
+        gain.gain.setValueAtTime(0.7, inicio);
+        gain.gain.exponentialRampToValueAtTime(0.01, inicio + 0.25);
+
+        osc.connect(filter);
+        filter.connect(gain);
+        gain.connect(ctx.destination);
+
+        osc.start(inicio);
+        osc.stop(inicio + 0.25);
+      }
+
+      const agora = ctx.currentTime;
+      fazerQuack(agora);
+      fazerQuack(agora + 0.30);
+
+      setTimeout(() => {
+        window.location.href = "segunda-pagina.html";
+      }, 600);
+    }
+  </script>
+
+</body>
+</html>
