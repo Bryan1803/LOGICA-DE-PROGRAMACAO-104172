@@ -12,6 +12,12 @@ nav {
     top: 0;
 }
 
+a, a:visited {
+    color: blue;
+    font-size: 20px;
+    margin: 0 10px;
+}
+
 div {
     text-align: center;
     padding: 20px;
@@ -28,6 +34,7 @@ img {
     max-width: 100%;
     height: auto;
     margin: 15px auto;
+    mix-blend-mode: multiply;
 }
 
 p {
@@ -52,5 +59,9 @@ body {
 }
 
 .body-index {
-    background-image: url("/static/img/bg-index.jpg");
+    background-image: url("img/2bg-index.jpg");
+}
+
+.body-sobre {
+    background-image: url("/static/img/bg-sobre.jpg");
 }
