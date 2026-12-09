@@ -12,6 +12,10 @@ nav {
     top: 0;
 }
 
+div {
+    text-align: center;
+    padding: 20px;
+}
 
 h1 {
     text-align: center;
@@ -20,16 +24,17 @@ h1 {
 }
 
 img {
+    display: block;
     max-width: 100%;
     height: auto;
-    margin: 5px auto;
+    margin: 15px auto;
 }
 
 p {
-    text-align: justify;
+    text-align: center;
     font-size: 15px;
     color: rgb(38, 117, 244);
-
+    margin-top: 8px;
 }
 
 footer {
@@ -37,4 +42,15 @@ footer {
     padding: 15px;
     width: 100%;
     bottom: 0;
+}
+
+body {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-index {
+    background-image: url("/static/img/bg-index.jpg");
 }
